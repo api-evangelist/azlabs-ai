@@ -64,30 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AZ Labs designs and delivers custom and white‑label software and AI systems for sales, service and operations worldwide, and builds AI products including a live grocery price API, Clip Factory, Refract and Job Search. It offers EU e‑invoice APIs with free test access.
+AZ Labs designs and delivers custom and white‑label software and AI systems for sales, service and operations worldwide. They build AI products such as a live grocery price API, Clip Factory, Refract, and a Job Search platform, and also provide EU e‑invoice APIs with free test access, supporting businesses across multiple continents with scalable, secure solutions.
 
-**Areas:** Company
+**Areas:** Company · AI · Software · API · SaaS
 
 ## AZ Labs on APIs.io
 
 Everything profiled for AZ Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/azlabs-ai/](https://apis.io/providers/azlabs-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (7)
 
-- Grocery Data API — Grocery prices from 330 stores across 32 countries.
-- E‑Invoice API — EU e‑invoice API.
+- [AZ Labs Barcodes API](https://apis.io/apis/azlabs-ai/azlabs-ai-barcodes-api/) — EAN, UPC and GTIN lookups per retailer.
+- [AZ Labs Comparison & Baskets API](https://apis.io/apis/azlabs-ai/azlabs-ai-comparison-baskets-api/) — Same-pack comparisons, basket totals and caller-supplied payloads.
+- [AZ Labs E Invoice API](https://apis.io/apis/azlabs-ai/azlabs-ai-e-invoice-api/) — The E-Invoice API from AZ Labs, for e-invoice.
+- [AZ Labs Search & Products API](https://apis.io/apis/azlabs-ai/azlabs-ai-search-products-api/) — Live product search and single-product lookups.
+- [AZ Labs Stores API](https://apis.io/apis/azlabs-ai/azlabs-ai-stores-api/) — Retailers, plan access and store discovery. Listing stores costs no credits.
+- [AZ Labs Watchlists & History API](https://apis.io/apis/azlabs-ai/azlabs-ai-watchlists-history-api/) — Dated prices, scheduled checks, alerts and the saved Next shop.
+- [AZ Labs Webhooks API](https://apis.io/apis/azlabs-ai/azlabs-ai-webhooks-api/) — The Webhooks API from AZ Labs, for webhooks.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AZ Labs Agentic Access](https://apis.io/agentic-access/azlabs-ai/azlabs-ai-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [BarcodeResponse](https://apis.io/schemas/azlabs-ai/azlabs-ai-barcode-response/)
+- [CompareResponse](https://apis.io/schemas/azlabs-ai/azlabs-ai-compare-response/)
+- [DocumensoConversionRequest](https://apis.io/schemas/azlabs-ai/azlabs-ai-documenso-conversion-request/)
+- [DocumensoConverted](https://apis.io/schemas/azlabs-ai/azlabs-ai-documenso-converted/)
+- [OptimizeBasketRequest](https://apis.io/schemas/azlabs-ai/azlabs-ai-optimize-basket-request/)
+- [OptimizeBasketResponse](https://apis.io/schemas/azlabs-ai/azlabs-ai-optimize-basket-response/)
+- [Product](https://apis.io/schemas/azlabs-ai/azlabs-ai-product/)
+- [RelayIngestResult](https://apis.io/schemas/azlabs-ai/azlabs-ai-relay-ingest-result/)
+- [SearchResponse](https://apis.io/schemas/azlabs-ai/azlabs-ai-search-response/)
+- [Validation](https://apis.io/schemas/azlabs-ai/azlabs-ai-validation/)
+- [WebhookDeliverySummary](https://apis.io/schemas/azlabs-ai/azlabs-ai-webhook-delivery-summary/)
+- [WebhookEndpoint](https://apis.io/schemas/azlabs-ai/azlabs-ai-webhook-endpoint/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Azlabs Ai Context](https://apis.io/jsonld/azlabs-ai/azlabs-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AZ Labs API Rules](https://apis.io/rules/azlabs-ai/azlabs-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AZ Labs Authentication](https://apis.io/security/azlabs-ai/azlabs-ai-authentication/)
+- [AZ Labs Domain Security](https://apis.io/security/azlabs-ai/azlabs-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AZ Labs Plans Pricing](https://apis.io/plans/azlabs-ai/azlabs-ai-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://azlabs.ai/)
+- [Documentation](https://azlabs.ai/guides)
+- [API reference](https://azlabs.ai/llms.txt)
+- [Pricing](https://azlabs.ai/pricing)
+- [Security](https://azlabs.ai/security/incidents)
+- [Terms of service](https://azlabs.ai/terms)
+- [Privacy policy](https://azlabs.ai/privacy)
+- [GitHub](https://github.com/azlabs-ai)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/azlabs-ai/](https://apis.io/providers/azlabs-ai/).
+**Kin Score 53.2** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 71.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 47.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/azlabs-ai/](https://apis.io/providers/azlabs-ai/).
 
 ## How this profile is made
 
